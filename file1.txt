@@ -1,2 +1,3 @@
 first file - upd in master
 second string
+clone1
