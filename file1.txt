@@ -1,2 +1,4 @@
-first file - upd in master
+first file
 second string
+third string added in branch1
+
