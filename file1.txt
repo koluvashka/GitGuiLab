@@ -1,2 +1,2 @@
-first file
+first file - upd in master
 second string
